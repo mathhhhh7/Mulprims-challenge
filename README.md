@@ -25,3 +25,5 @@ Found a Match?
 (Note: if you discoverd a New formula, or find all 10^10^10^24 numbers. please share!)
 
 
+(Note 2: ​The tolerance (error margin) is actually 10^{-20} (1e-20), not 10^{-6} (1e-6)).
+
