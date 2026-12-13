@@ -1,4 +1,3 @@
-
 import math
 
 
@@ -71,7 +70,7 @@ def us_adi(us):
     return f"10^{int(round(math.log10(us)))}"
 
 
-def log10_degerlendir(log10_x, tolerans=1e-6):
+def log10_degerlendir(log10_x, tolerans=1e-20):
     son_log10 = log10_x * ON_TUR_CARPAN
     en_yakin_us = None
     en_kucuk_fark = float("inf")
@@ -85,7 +84,7 @@ def log10_degerlendir(log10_x, tolerans=1e-6):
 
 
 def tek_test_log10(
-    log10_x, etiket, adimlar=(0.1, 0.01), tolerans=1e-6, kayitlar=None
+    log10_x, etiket, adimlar=(0.1, 0.01), tolerans=1e-20, kayitlar=None
 ):
     uygun, yakin_us, fark, son_log10 = log10_degerlendir(
         log10_x, tolerans
